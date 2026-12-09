@@ -54,8 +54,8 @@ then push. the next person or agent starts from that report
 
 ## commands for this repo
 
-- test: `npm test`
-- build: `npm run build`
+- test: `npm test` (package.json:19)
+- build: `npm run build` (package.json:18)
 - where this repo's README, AGENTS.md or other docs set a stricter rule (a human approval before merge, a release step, a protected file), that rule wins over this file
 
 ## when to stop and ask
